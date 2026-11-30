@@ -1,0 +1,8 @@
+@model LedgerPro.ViewComponents.UserSessionViewComponent.UserSessionViewModel
+<div class="session-indicator" title="Session information">
+    <span>Signed in as <strong>@Model.UserName</strong></span>
+    @if (!string.IsNullOrWhiteSpace(Model.PreviousVisitUtc))
+    {
+        <small>Previous activity: @Model.PreviousVisitUtc</small>
+    }
+</div>
